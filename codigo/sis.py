@@ -19,7 +19,7 @@ while True:
        with open(c,"r") as arquivo:
            saldo=float(arquivo.read())
            print('Saldo: ', saldo)
-           input("\nPressione ENTER para continuar...")
+           
 
     elif op == '2':
        v=float(input('Digite o valor: '))
